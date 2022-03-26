@@ -28,6 +28,8 @@ BSL Shaderの場合、これらの設定が必要
 - シェーダーのオプション -> Material -> Material Format -> LabPBRに
 - シェーダーのオプション -> Material -> Advanced Materials -> ONに
 
+作者は軽く試合でも使える[DrDestens MCShaders](https://www.curseforge.com/minecraft/customization/drdestens-minecraftshaders)を使用している
+
 ### マテリアル設定
 
 インクのPBR(物理ベースレンダリング)は以下の色単色で現状設定している。
