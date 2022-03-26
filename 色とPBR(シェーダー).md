@@ -34,6 +34,8 @@ BSL Shaderの場合、これらの設定が必要
 
 作者は軽く試合でも使える[DrDestens MCShaders](https://www.curseforge.com/minecraft/customization/drdestens-minecraftshaders)を使用している
 
+また、他のブロックのPBRについては軽量な[UltimaCraft PBR](https://www.curseforge.com/minecraft/texture-packs/ultimacraft-pbr)をおすすめする。ただ競合するので導入画面でこのリソースパックより下に配置しないといけない。
+
 ### マテリアル設定
 
 インクのPBR(物理ベースレンダリング)は以下の色単色で現状設定している。
