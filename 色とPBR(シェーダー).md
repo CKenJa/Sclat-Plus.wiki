@@ -18,9 +18,13 @@ sclat1では、以下の色のインクランダム2つが試合に使われる�
 
 ## PBR
 
+対応してる影modを入れたら質感がインクっぽくなる。ちなみに素のsclatも対応してたりする。
+
 ### 対応シェーダー
 
 LabPBRに準拠しているので、**SEUS系のシェーダーの場合は正常に動かない。**
+
+[また2022年3月現在、Iris ShaderでPBRは動かない](https://github.com/IrisShaders/Iris/issues/130)
 
 [このサイト](https://wiki.shaderlabs.org/wiki/LabPBR_Supported_Packs)に載っているシェーダーや、その作者が作ったほかのシェーダーなら対応している。他にもsildur氏制作のシェーダーなども対応している。
 
