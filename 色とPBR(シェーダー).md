@@ -22,9 +22,11 @@ sclat1では、以下の色のインクランダム2つが試合に使われる�
 
 LabPBRに準拠しているので、**SEUS系のシェーダーの場合は正常に動かない。**
 
-このサイトに載っているシェーダーや、その作者が作ったほかのシェーダーなら対応している。他にもsildur氏制作のシェーダーなども対応している。
+[このサイト](https://wiki.shaderlabs.org/wiki/LabPBR_Supported_Packs)に載っているシェーダーや、その作者が作ったほかのシェーダーなら対応している。他にもsildur氏制作のシェーダーなども対応している。
 
-https://wiki.shaderlabs.org/wiki/LabPBR_Supported_Packs
+BSL Shaderの場合、これらの設定が必要
+- シェーダーのオプション -> Material -> Material Format -> LabPBRに
+- シェーダーのオプション -> Material -> Advanced Materials -> ONに
 
 ### マテリアル設定
 
